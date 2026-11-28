@@ -41,6 +41,9 @@ impl Foo {
 ```
 
 
+About methods, with a similar crate [using-param](https://crates.io/crates/using-param).
+
+
 # Example
 
 ```rust
